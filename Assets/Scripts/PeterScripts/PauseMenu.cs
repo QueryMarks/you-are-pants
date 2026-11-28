@@ -53,6 +53,7 @@ public class PauseMenu : MonoBehaviour
     }
     public void MainMenuButton()
     {
+        ResumeButton();
         SceneManager.LoadScene("StartScene");
     }
     public void QuitButton()
