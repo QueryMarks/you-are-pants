@@ -817,8 +817,8 @@ MonoBehaviour:
   projectilePrefab: {fileID: 3978325748283405655, guid: 2f990438eb404ee468ae4b29fbad16d1, type: 3}
   fireRate: 1
   _nextFire: 0
-  projSpeed: 0
-  projLife: 20
+  projSpeed: 1
+  projLife: 3
   projSpawn: {fileID: 121250077}
   chaseDistance: 5
   hitbox: {fileID: 170336483}

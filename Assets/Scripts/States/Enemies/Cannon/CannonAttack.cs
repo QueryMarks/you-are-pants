@@ -16,10 +16,10 @@ public class CannonAttack : CannonState
         //enemy.enemyRigid.linearVelocity = Vector3.Normalize(enemy.player.transform.position - enemy.transform.position) * cannon.attackSpeed;
     }
     public override void FixedUpdate()
-    {       
-        //Shoot projectile forward - ME
+    {
         GameObject proj;
         Damager dam;
+        ProjectileEnemy pe;
 
         proj = GameObject.Instantiate(cannon.projectilePrefab,cannon.projSpawn.transform.position,Quaternion.identity);
         dam = proj.GetComponent<Damager>();
@@ -35,7 +35,19 @@ public class CannonAttack : CannonState
 
         Object.Destroy(proj,cannon.projLife);
 
-        //proj.transform.position = Vector3.MoveTowards(proj.transform.position,startAttackPos,cannon.projSpeed);
+        pe = proj.GetComponent<ProjectileEnemy>();
+
+        if(pe != null)
+        {
+            pe.setSpeed(new Vector2(cannon.projSpeed,0));
+            pe.setShotSpot(cannon.player.transform.position);
+        }
+        else
+        {
+            Debug.LogError("Projectile does not have Enemy Projectile Script!");
+        }
+
+       
         
         stateMachine.ChangeState(new CannonIdle());
     }
