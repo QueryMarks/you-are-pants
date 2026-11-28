@@ -161,11 +161,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 52.7
+      value: 55.7
       objectReference: {fileID: 0}
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 28.303476
+      value: 26.88
       objectReference: {fileID: 0}
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1571,7 +1571,7 @@ Transform:
   m_GameObject: {fileID: 278031219}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 55.86, y: 48.93, z: 0}
+  m_LocalPosition: {x: 50, y: 48.93, z: 0}
   m_LocalScale: {x: 2, y: 0.29999998, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3592,11 +3592,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.29999924
+      value: -2.46
       objectReference: {fileID: 0}
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 52.303474
+      value: 50.78
       objectReference: {fileID: 0}
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5346,11 +5346,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 45.7
+      value: 47.68
       objectReference: {fileID: 0}
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.3034756
+      value: 1.05
       objectReference: {fileID: 0}
     - target: {fileID: 634957613184410705, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6335,7 +6335,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3392969301903977176, guid: 6f7865edaa52a4247810586a6af0f4b6, type: 3}
       propertyPath: rightSpot.x
-      value: 52
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 3392969301903977176, guid: 6f7865edaa52a4247810586a6af0f4b6, type: 3}
       propertyPath: rightSpot.y
