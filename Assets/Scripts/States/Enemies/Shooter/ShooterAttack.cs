@@ -13,6 +13,7 @@ public class ShooterAttack : ShooterState
     }
     public override void FixedUpdate()
     {
+        Debug.Log("SHOOTER IS ATTACKING!");
         timer += 1;
         if (timer >= 45)
         {

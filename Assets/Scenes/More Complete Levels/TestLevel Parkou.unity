@@ -1015,11 +1015,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 459757989327299039, guid: 628ecc8be3476ad4596ad1f0f1cf8c15, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 48.62
+      value: 11.619999
       objectReference: {fileID: 0}
     - target: {fileID: 459757989327299039, guid: 628ecc8be3476ad4596ad1f0f1cf8c15, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 53.91
+      value: 1.9099998
       objectReference: {fileID: 0}
     - target: {fileID: 459757989327299039, guid: 628ecc8be3476ad4596ad1f0f1cf8c15, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4886,6 +4886,10 @@ PrefabInstance:
     - target: {fileID: 3067350819854727137, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: m_Name
       value: Spawner (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3067350819854727137, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4756772037444391177, guid: 635c79ad0343f9d4cbdc6dd601dcc74b, type: 3}
       propertyPath: enemyCount
