@@ -30,6 +30,12 @@ public class ProjectileLauncher : MonoBehaviour
 
     void Update()
     {
+        if (player == null)
+        {
+            Debug.Log("Projectile Launcher failed to find ThePlayer gameobject!");
+            return;
+        }
+
         float distance = Vector3.Distance(transform.position, player.position);
         if(distance<=range&&Time.time>=nextFireTime)
         {
@@ -73,6 +79,6 @@ public class ProjectileLauncher : MonoBehaviour
         {
             direction = Vector3.left;
         }
-        rb.linearVelocity = Vector3.left * projectileSpeed;
+        rb.linearVelocity = direction * projectileSpeed;
     }
 }

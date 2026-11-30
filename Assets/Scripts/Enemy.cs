@@ -46,7 +46,7 @@ public abstract class Enemy : MonoBehaviour
         currentHealth = maxHealth;
 
         hpCon = new GameObject("Enemy HP");
-        hpCon.transform.SetParent(FindAnyObjectByType<Canvas>().transform,false);
+        hpCon.transform.SetParent(FindAnyObjectByType<Canvas>().transform, (Transform)null);
         tmp = hpCon.AddComponent<TextMeshProUGUI>();
 
         tmp.text = currentHealth.ToString() + "/" + maxHealth.ToString();
