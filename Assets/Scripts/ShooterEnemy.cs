@@ -13,6 +13,8 @@ public class ShooterEnemy : Enemy
     {
         base.Start();
         stateMachine.StateInit(new ShooterIdle());
+
+        
     }
 
     // Update is called once per frame
