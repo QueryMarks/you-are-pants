@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using Unity.VisualScripting;
 
 public abstract class Enemy : MonoBehaviour
 {
@@ -38,6 +39,27 @@ public abstract class Enemy : MonoBehaviour
         stateMachine = GetComponent<StateMachine>();
         enemyRigid = GetComponent<Rigidbody>();
         myObject = this.gameObject;
+
+        if(hpPickup == null)
+        {
+            hpPickup = Resources.Load<GameObject>("Pickups/PickupHealth");
+
+            if(hpPickup == null)
+            {
+                Debug.LogError("Enemy does not have access to the HP Pickup Prefab!");
+            }
+            
+        }
+
+        if(invinciblePickup == null)
+        {
+            invinciblePickup = Resources.Load<GameObject>("Pickups/PickupInvincible");
+
+            if(invinciblePickup == null)
+            {
+                Debug.LogError("Enemy does not have access to the Invincible Pickup Prefab!");
+            }
+        }
 
         
 
@@ -82,7 +104,7 @@ public abstract class Enemy : MonoBehaviour
 
     public void Die()
     {
-        Debug.Log("dying");
+        //Debug.Log("dying");
         int choice = Random.Range(0, 10);
         GameObject pickup;
         if (choice <= 7)

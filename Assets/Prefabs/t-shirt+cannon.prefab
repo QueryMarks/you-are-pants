@@ -85,7 +85,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2882968544940100420
 Transform:
   m_ObjectHideFlags: 0
@@ -469,8 +469,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileLauncher
   projectilePrefab: {fileID: 3978325748283405655, guid: 2f990438eb404ee468ae4b29fbad16d1, type: 3}
   firePoint: {fileID: 7022381666390250158}
+  player: {fileID: 0}
   projectileSpeed: 10
   fireRate: 2
+  range: 10
+  shootAt80Degrees: 0
 --- !u!1 &7686360409403604931
 GameObject:
   m_ObjectHideFlags: 0

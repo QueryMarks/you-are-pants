@@ -11,6 +11,8 @@ TagManager:
   - LevelManager
   - Projectile
   - Puzzle Block
+  - Pickup
+  - EnemyProj
   layers:
   - Default
   - TransparentFX
