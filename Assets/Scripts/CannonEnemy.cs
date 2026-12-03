@@ -27,11 +27,9 @@ public class CannonEnemy : Enemy
     // Update is called once per frame
     void Update()
     {
-        //Tell the animator if the player is close (LauncherIdle <-> LauncherFixed)
         float dist = Mathf.Abs(transform.position.x - player.transform.position.x);
         animator.SetBool("IsInRange", dist <= chaseDistance);
 
-        //Move up and down only while in LauncherIdle, otherwise stay in place
         if (animator.GetCurrentAnimatorStateInfo(0).IsName("LauncherIdle"))
         {
             transform.position = startPos + new Vector3(0, Mathf.Sin(Time.time * bobSpeed) * bobHeight, 0);

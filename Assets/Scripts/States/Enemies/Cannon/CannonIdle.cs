@@ -15,7 +15,6 @@ public class CannonIdle : CannonState
         float dist = Mathf.Abs(enemy.gameObject.transform.position.x - enemy.player.gameObject.transform.position.x);
         //Debug.Log(dist);
         bool isFixed = cannon.animator.GetCurrentAnimatorStateInfo(0).IsName("LauncherFixed") && !cannon.animator.IsInTransition(0);
-        Debug.Log("dist ok: " + (dist <= cannon.chaseDistance) + "  cooldown ok: " + (Time.time >= cannon._nextFire) + "  isFixed: " + isFixed);
         if (dist <= cannon.chaseDistance && Time.time >= cannon._nextFire && isFixed)
         {
             cannon._nextFire = Time.time + cannon.fireRate;
