@@ -95,7 +95,11 @@ public class Player : MonoBehaviour
     private void HandlePuddle()
     {
         puddleTimer--;
-        health.LoseHealth(1f);
+        if (puddleTimer % 60 == 0 && health.health > 1)
+        {
+            health.LoseHealth(1f);
+            UpdateUI();
+        }
         if (puddleTimer == 0)
         {
             sprite.color = Color.white;
