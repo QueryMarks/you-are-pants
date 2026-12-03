@@ -12,7 +12,9 @@ public class CannonAttack : CannonState
     {
         base.Enter();
         //cannon.hitbox.SetActive(true);
-        cannon.animator.SetTrigger("Attack");
+        cannon.animator.SetTrigger("Shoot");
+        SoundEffectManager.Play("ProjectileShoot");
+
         //enemy.enemyRigid.linearVelocity = Vector3.Normalize(enemy.player.transform.position - enemy.transform.position) * cannon.attackSpeed;
     }
     public override void FixedUpdate()
@@ -53,8 +55,7 @@ public class CannonAttack : CannonState
     }
     public override void Exit()
     {
-        cannon.animator.SetTrigger("Idle");
-        //cannon.hitbox.SetActive(false);
+        
     }
 
 }
