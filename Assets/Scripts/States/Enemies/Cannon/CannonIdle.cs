@@ -14,17 +14,19 @@ public class CannonIdle : CannonState
     {
         float dist = Mathf.Abs(enemy.gameObject.transform.position.x - enemy.player.gameObject.transform.position.x);
         //Debug.Log(dist);
-        if (dist <= cannon.chaseDistance && Time.time >= cannon._nextFire)
+        bool isFixed = cannon.animator.GetCurrentAnimatorStateInfo(0).IsName("LauncherFixed") && !cannon.animator.IsInTransition(0);
+        if (dist <= cannon.chaseDistance && Time.time >= cannon._nextFire && isFixed)
         {
             cannon._nextFire = Time.time + cannon.fireRate;
             //Attack the player when they are near - ME
             stateMachine.ChangeState(new CannonAttack());
         }
-        else
+        else if (dist > cannon.chaseDistance)
         {
-            //enemy.enemyRigid.linearVelocity = new Vector3(Mathf.Sin(Time.fixedTime), 0, 0);
+            //Player left, so forget any shot that was waiting
+            cannon.animator.ResetTrigger("Shoot");
         }
 
-        
+
     }
 }
