@@ -32,7 +32,10 @@ public class PlayerRun : PlayerState
         if (Input.GetAxisRaw("Horizontal") == 0)
         {
             StopFootsteps();
-            playerRigid.linearVelocity = new Vector3(0, playerRigid.linearVelocity.y, 0);
+            if (player.washedTimer == 0)
+            {
+                playerRigid.linearVelocity = new Vector3(0, playerRigid.linearVelocity.y, 0);
+            }    
             stateMachine.ChangeState(new PlayerIdle());
         }
         else

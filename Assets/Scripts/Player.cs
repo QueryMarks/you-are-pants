@@ -32,12 +32,18 @@ public class Player : MonoBehaviour
     [SerializeField] TextMeshProUGUI comboText = null;
     [SerializeField] TextMeshProUGUI healthText = null;
 
-    [SerializeField] SpriteRenderer sprite;
+    public SpriteRenderer sprite;
 
     [SerializeField] GameObject invincibleParticles;
+    [SerializeField] GameObject washedParticles;
+
+    [SerializeField] PhysicsMaterial slippery;
+    [SerializeField] Collider collider;
 
 
     public int puddleTimer = 0;
+
+    public int washedTimer = 0;
 
     //A bool used for cancelling attacks in combos early. Set/unset by the animator, and checked/unset by the player's state.
     public bool cancelCheck;
@@ -90,6 +96,10 @@ public class Player : MonoBehaviour
         {
             HandlePuddle();
         }
+        if (washedTimer > 0)
+        {
+            HandleWashed();
+        }
     }
 
     private void HandlePuddle()
@@ -105,6 +115,18 @@ public class Player : MonoBehaviour
             sprite.color = Color.white;
             moveAccel = defaultMoveAccel;
             movePower = defaultMovePower;
+        }
+    }
+
+    private void HandleWashed()
+    {
+        washedTimer--;
+        if (washedTimer == 0)
+        {
+            sprite.color = Color.white;
+            moveAccel = defaultMoveAccel;
+            collider.material = null;
+            washedParticles.SetActive(false);
         }
     }
 
@@ -245,5 +267,14 @@ public class Player : MonoBehaviour
         sprite.color = Color.brown;
         moveAccel *= 0.5f;
         movePower *= 0.5f;
+    }
+
+    public void GoWashed(GameObject washer)
+    {
+        PlayerWashed washedState = new PlayerWashed();
+        washedState.washer = washer;
+        stateMachine.ChangeState(washedState);
+        collider.material = slippery;
+        washedParticles.SetActive(true);
     }
 }
