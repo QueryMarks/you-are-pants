@@ -19,7 +19,7 @@ public class PlayerWashed : PlayerState
         {
             Vector3 washy = new Vector3(
                 washer.transform.position.x - 0.25f,
-                washer.transform.position.y,
+                washer.transform.position.y - 0.25f,
                 player.transform.position.z
                 );
             player.gameObject.transform.position = washy;

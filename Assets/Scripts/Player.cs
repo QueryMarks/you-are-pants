@@ -267,14 +267,17 @@ public class Player : MonoBehaviour
         sprite.color = Color.sandyBrown;
         moveAccel *= 0.5f;
         movePower *= 0.5f;
+        SoundEffectManager.Play("Puddle");
     }
 
     public void GoWashed(GameObject washer)
     {
         PlayerWashed washedState = new PlayerWashed();
+        transform.localScale = new Vector3(1, 1, 1);
         washedState.washer = washer;
         stateMachine.ChangeState(washedState);
         collider.material = slippery;
         washedParticles.SetActive(true);
+        SoundEffectManager.Play("Washer");
     }
 }

@@ -219,6 +219,12 @@ MonoBehaviour:
   - name: ParryAttack
     audioClips:
     - {fileID: 8300000, guid: ce2386b79e35b72458074ead422edc1f, type: 3}
+  - name: Puddle
+    audioClips:
+    - {fileID: 8300000, guid: 8d1df558dc848e34096ff394fd72b5fb, type: 3}
+  - name: Washer
+    audioClips:
+    - {fileID: 8300000, guid: dbc5e68f8b2772f4eb3a39517fc86df3, type: 3}
 --- !u!114 &2753598380104409537
 MonoBehaviour:
   m_ObjectHideFlags: 0
