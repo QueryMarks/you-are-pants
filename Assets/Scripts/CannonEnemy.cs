@@ -27,6 +27,9 @@ public class CannonEnemy : Enemy
     // Update is called once per frame
     void Update()
     {
+        /*
+        //Why the hell are we physically moving the enemy's transform? - ME
+        
         float dist = Mathf.Abs(transform.position.x - player.transform.position.x);
         animator.SetBool("IsInRange", dist <= chaseDistance);
 
@@ -38,5 +41,6 @@ public class CannonEnemy : Enemy
         {
             transform.position = startPos;
         }
+        */
     }
 }
