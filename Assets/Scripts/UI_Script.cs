@@ -39,7 +39,6 @@ public class UI_Script : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
     void Update()
     {
         elapsedTime += Time.deltaTime;
@@ -57,7 +56,6 @@ public class UI_Script : MonoBehaviour
             }
         }
 
-        // ---- health bar ----
         float hp = player.GetHP();
         if (maxHp < 0f || hp > maxHp)
         {
@@ -74,7 +72,6 @@ public class UI_Script : MonoBehaviour
         if (hpFill != null)
         {
             hpFill.fillAmount = Mathf.MoveTowards(hpFill.fillAmount, ratio, dt * 3f);
-            // flash white when hit, pulse red when low
             Color c = hpFillColor;
             if (ratio <= 0.25f)
             {
@@ -104,7 +101,6 @@ public class UI_Script : MonoBehaviour
         }
         shake = Mathf.MoveTowards(shake, 0f, dt * 3.5f);
 
-        // ---- combo ----
         int c2 = player.combo;
         if (c2 > lastCombo)
         {
