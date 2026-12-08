@@ -224,8 +224,8 @@ public class Player : MonoBehaviour
 
     public void UpdateUI()
     {
-        comboText.text = "Combo: " + combo.ToString();
-        healthText.text = "Health: " + health.health.ToString();
+        comboText.text = combo.ToString();
+        healthText.text = Mathf.CeilToInt(health.health).ToString();
     }
 
     public void GainHealth(float amount)

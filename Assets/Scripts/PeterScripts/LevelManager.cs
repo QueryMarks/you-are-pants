@@ -36,14 +36,14 @@ public class LevelManager : MonoBehaviour
            Debug.Log("Level Manager does not have Enemies to kill Text Box!");
        }
 
-       thing.text = "Enemies: " + maxEnemies +"\nDead: " + deadEnemies;
+        thing.text = EnemyCountText();
 
        
     }
 
     public void LateUpdate()
     {
-        thing.text = "Enemies: " + maxEnemies +"\nDead: " + deadEnemies;
+        thing.text = EnemyCountText();
         if(deadEnemies >= maxEnemies)
         {
             canWin = true;
@@ -56,7 +56,7 @@ public class LevelManager : MonoBehaviour
     {
         maxEnemies = 0;
         deadEnemies = 0;
-        thing.text = "Enemies: " + maxEnemies +"\nDead: " + deadEnemies;
+        thing.text = EnemyCountText();
 
         Invoke(nameof(Load), loadDelay);
     }
@@ -72,7 +72,7 @@ public class LevelManager : MonoBehaviour
         maxEnemies = 0;
         deadEnemies = 0;
 
-        thing.text = "Enemies: " + maxEnemies +"\nDead: " + deadEnemies;
+        thing.text = EnemyCountText();
         Player player = FindFirstObjectByType<Player>();
         UI_Script ui = FindFirstObjectByType<UI_Script>();
 
@@ -93,7 +93,10 @@ public class LevelManager : MonoBehaviour
 
         //SceneManager.LoadScene("");
     }
-
+    static string EnemyCountText()
+    {
+        return deadEnemies + "<size=70%> / " + maxEnemies + "</size>";
+    }
     static public void updateDead()
     {
         deadEnemies++;
