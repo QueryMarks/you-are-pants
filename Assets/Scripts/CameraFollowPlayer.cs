@@ -6,6 +6,12 @@ public class CameraFollowPlayer : MonoBehaviour
     [SerializeField] GameObject player;
     [SerializeField] float cameraZDistance = -10;
     [SerializeField] float minChaseDistance = 0.05f;
+
+    [SerializeField] GameObject backgroundImage = null;
+
+    private int stepCount = 0;
+
+    public bool isTest = false;
         
     void Awake()
     {
@@ -14,6 +20,21 @@ public class CameraFollowPlayer : MonoBehaviour
             //Now tracks the player's body for camera reasons.
             player = GameObject.FindWithTag("ThePlayer");
         }
+
+        if(isTest)
+        {
+            if(backgroundImage == null)
+            {
+                Debug.LogError("Camera does not have a background immage for the level/player!");
+            }
+        }
+        else
+        {
+            backgroundImage.SetActive(false);
+        }
+
+
+
     }
 
     void Start()
@@ -30,6 +51,8 @@ public class CameraFollowPlayer : MonoBehaviour
     void FixedUpdate()
     {
         Vector3 mattPos = Vector3.zero;
+        GameObject temp = null;
+
         if(player != null)
         {
             //move towards the player's position by either the minimum chase distance or, if the player is pretty far, 1/10th the distance to player
@@ -54,6 +77,12 @@ public class CameraFollowPlayer : MonoBehaviour
         else
         {
             Debug.LogWarning("Player is NULL!");
+        }
+
+        if(backgroundImage != null && isTest)
+        {
+            mattPos.z = 10;
+            backgroundImage.transform.position = mattPos;
         }
     }
 }
