@@ -18,7 +18,9 @@ public class PlayerState : State
     public override void TakeDamage(Damager damager)
     {
         //player's reaction to damage
-        Debug.Log("I have taken damage i'm the playerer");
+        //Debug.Log("I have taken damage i'm the playerer");
+        //Debug.Log("Dam: " + damager.gameObject.name);
+
         bool survivedDamage = player.health.LoseHealth(damager.damage);
         player.UpdateCombo(0);
         //player.UpdateUI();
@@ -33,6 +35,13 @@ public class PlayerState : State
         {
             player.health.TakeKnockback(damager);
             stateMachine.ChangeState(new PlayerHurt());
+        }
+
+        //Projectiles should die after contacing the player! - ME
+        if(damager.gameObject.tag == "EnemyProj")
+        {
+            Debug.Log("Player touched an enemy's proj! Killing the proj!");
+            Object.Destroy(damager.gameObject);
         }
         //if this state should be stunnable, include logic here, such as
         //StateMachine.ChangeState(new PlayerStunState());

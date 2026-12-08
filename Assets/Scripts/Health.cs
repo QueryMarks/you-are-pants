@@ -49,6 +49,15 @@ public class Health : MonoBehaviour
 
     public void TakeKnockback(Damager damager)
     {
+        if(damager.owner == null)
+        {
+            //This occurs when the owner of the projectile is dead.
+            //The projectile should die here - ME
+            Debug.Log("Owner is dead, projectile killing itself!");
+            Destroy(damager.gameObject);
+            return;
+        }
+
         Rigidbody rb = GetComponentInChildren<Rigidbody>();
         float myPosX = rb.position.x;
         float damagerPosX = damager.owner.transform.position.x;

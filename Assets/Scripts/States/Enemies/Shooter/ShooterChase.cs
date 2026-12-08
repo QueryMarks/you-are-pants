@@ -8,7 +8,7 @@ public class ShooterChase : ShooterState
     {
         base.Enter();
         enemy.enemyRigid.linearVelocity = Vector3.zero;
-        
+
     }
 
     public override void FixedUpdate()
@@ -20,7 +20,7 @@ public class ShooterChase : ShooterState
         }
         else if ((enemy.gameObject.transform.position.x > enemy.player.gameObject.transform.position.x))
         {
-             shoot.Face(false);
+            shoot.Face(false);
         }
 
         if (Mathf.Abs(enemy.gameObject.transform.position.x - enemy.player.gameObject.transform.position.x) > shoot.chaseDistance)

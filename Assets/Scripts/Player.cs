@@ -8,6 +8,10 @@ public class Player : MonoBehaviour
     //movement variables
     public float movePower = 2f;
     public float moveAccel = 1f;
+
+    float defaultMovePower;
+    float defaultMoveAccel;
+    
     public float maxJumpHeight = 10f;
     public float jumpPower = 10f;
 
@@ -28,9 +32,18 @@ public class Player : MonoBehaviour
     [SerializeField] TextMeshProUGUI comboText = null;
     [SerializeField] TextMeshProUGUI healthText = null;
 
-    [SerializeField] SpriteRenderer sprite;
+    public SpriteRenderer sprite;
 
     [SerializeField] GameObject invincibleParticles;
+    [SerializeField] GameObject washedParticles;
+
+    [SerializeField] PhysicsMaterial slippery;
+    [SerializeField] Collider collider;
+
+
+    public int puddleTimer = 0;
+
+    public int washedTimer = 0;
 
     //A bool used for cancelling attacks in combos early. Set/unset by the animator, and checked/unset by the player's state.
     public bool cancelCheck;
@@ -60,6 +73,8 @@ public class Player : MonoBehaviour
             Debug.LogError("ComboText is null!");
         }
 
+        defaultMovePower = movePower;
+        defaultMoveAccel = moveAccel;
         
 
         UpdateUI();
@@ -72,6 +87,46 @@ public class Player : MonoBehaviour
         {
 
             //Debug.Log("IT JUMPS IN THE NORMAL PLAYER WORLD");
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        if (puddleTimer > 0)
+        {
+            HandlePuddle();
+        }
+        if (washedTimer > 0)
+        {
+            HandleWashed();
+        }
+    }
+
+    private void HandlePuddle()
+    {
+        puddleTimer--;
+        if (puddleTimer % 60 == 0 && health.health > 1)
+        {
+            health.LoseHealth(1f);
+            UpdateUI();
+        }
+        if (puddleTimer == 0)
+        {
+            sprite.color = Color.white;
+            moveAccel = defaultMoveAccel;
+            movePower = defaultMovePower;
+        }
+    }
+
+    private void HandleWashed()
+    {
+        washedTimer--;
+        if (washedTimer == 0)
+        {
+            sprite.color = Color.white;
+            moveAccel = defaultMoveAccel;
+            collider.material = null;
+            washedParticles.SetActive(false);
         }
     }
 
@@ -204,5 +259,22 @@ public class Player : MonoBehaviour
         sprite.color = new Color(sprite.color.r, sprite.color.g, sprite.color.b, 1f);
         invincibleParticles.SetActive(false);
         SoundEffectManager.Play("GoVincible");
+    }
+
+    public void GoPuddled()
+    {
+        puddleTimer = 600;
+        sprite.color = Color.sandyBrown;
+        moveAccel *= 0.5f;
+        movePower *= 0.5f;
+    }
+
+    public void GoWashed(GameObject washer)
+    {
+        PlayerWashed washedState = new PlayerWashed();
+        washedState.washer = washer;
+        stateMachine.ChangeState(washedState);
+        collider.material = slippery;
+        washedParticles.SetActive(true);
     }
 }

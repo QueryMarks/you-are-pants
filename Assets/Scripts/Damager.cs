@@ -8,7 +8,7 @@ public enum DMG_ALIGN
 
 public class Damager : MonoBehaviour
 {
-    public GameObject owner;
+    public GameObject owner = null;
     //Alignment is if the damage is for enemies or players
     
     [SerializeField] public DMG_ALIGN damageAlign = DMG_ALIGN.PLAYERDMG;
@@ -49,4 +49,11 @@ public class Damager : MonoBehaviour
             }
         }
     }
+
+    public DMG_ALIGN getDamageAllign()
+    {
+        return damageAlign;
+    }
 }
+
+

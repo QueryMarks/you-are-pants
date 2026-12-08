@@ -175,7 +175,6 @@ GameObject:
   - component: {fileID: 1000847117796823948}
   - component: {fileID: 4430962629311548985}
   - component: {fileID: 7899298571372400830}
-  - component: {fileID: 1999683082910928108}
   m_Layer: 0
   m_Name: ShooterEnemy
   m_TagString: Enemy
@@ -277,11 +276,15 @@ MonoBehaviour:
   facing: -1
   hpPickup: {fileID: 215830226121053140, guid: a55bac34f1510754b89cf1130f41817e, type: 3}
   invinciblePickup: {fileID: 215830226121053140, guid: ae5a4049a0d1c8541a0c2dde40b882d9, type: 3}
-  chaseDistance: 10
-  attackDistance: 7
-  chaseSpeed: 2.5
-  attackSpeed: 7
-  hitbox: {fileID: 6515320322963229585, guid: 969f1593b0488cc4f8204a3aa3791ebe, type: 3}
+  chaseDistance: 7
+  attackDistance: 9
+  chaseSpeed: 3
+  attackSpeed: 5
+  fireRate: 1
+  projectileSpeed: 10
+  hitbox: {fileID: 3462712340625032392, guid: 14d37526a62356c4fa5a9eee50ca1b6c, type: 3}
+  projectilePrefab: {fileID: 1649888034447071060, guid: 05a41cd28bdc17241802d6f3b51a5cd4, type: 3}
+  firePoint: {fileID: 2326750061234340111}
 --- !u!95 &7899298571372400830
 Animator:
   serializedVersion: 7
@@ -304,25 +307,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &1999683082910928108
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7592088590908664865}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f45b16c74a4e7354fa6f163837c90740, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ProjectileLauncher
-  projectilePrefab: {fileID: 1649888034447071060, guid: 05a41cd28bdc17241802d6f3b51a5cd4, type: 3}
-  firePoint: {fileID: 2326750061234340111}
-  player: {fileID: 844449985722512728, guid: 9c7ad798e97dd2d4f93640d4628ef8d4, type: 3}
-  projectileSpeed: 10
-  fireRate: 2
-  range: 10
-  shootAt80Degrees: 0
 --- !u!1001 &3994675194497377719
 PrefabInstance:
   m_ObjectHideFlags: 0

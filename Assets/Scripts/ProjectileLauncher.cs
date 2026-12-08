@@ -5,6 +5,7 @@ public class ProjectileLauncher : MonoBehaviour
     public GameObject projectilePrefab;
     public Transform firePoint;
     public Transform player;
+    public Animator animator;
 
     public float projectileSpeed = 10f;
     public float fireRate = 2f;
@@ -37,10 +38,16 @@ public class ProjectileLauncher : MonoBehaviour
         }
 
         float distance = Vector3.Distance(transform.position, player.position);
-        if(distance<=range&&Time.time>=nextFireTime)
+        bool playerInRange = distance <= range;
+        animator.SetBool("IsInRange", playerInRange);
+        if(playerInRange&&Time.time>=nextFireTime)
         {
-            Shoot();
-            nextFireTime = Time.time + fireRate;
+            if (animator.GetCurrentAnimatorStateInfo(0).IsName("LauncherFixed") && !animator.IsInTransition(0))
+            {
+                Shoot();
+                nextFireTime = Time.time + fireRate;
+            }
+            
         }
     }
 
@@ -54,6 +61,11 @@ public class ProjectileLauncher : MonoBehaviour
             firePoint.position,
             firePoint.rotation
         );
+        SpriteRenderer sprite = projectile.GetComponent<SpriteRenderer>();
+        if (sprite != null)
+        {
+            sprite.enabled=true;
+        }
         SoundEffectManager.Play("ProjectileShoot");
         Damager damager = projectile.GetComponent<Damager>();
         if (damager != null)
@@ -79,6 +91,9 @@ public class ProjectileLauncher : MonoBehaviour
         {
             direction = Vector3.left;
         }
-        rb.linearVelocity = direction * projectileSpeed;
+
+        rb.linearVelocity = Vector3.left * projectileSpeed;
+        animator.SetTrigger("Shoot");
+
     }
 }
