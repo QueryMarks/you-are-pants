@@ -72,7 +72,7 @@ public abstract class Enemy : MonoBehaviour
         SpriteRenderer fill = hpFill.gameObject.AddComponent<SpriteRenderer>();
         fill.sprite = Resources.Load<Sprite>("EnemyHP/hp_fill");
         fill.sortingOrder = 51;
-        barHeight = GetComponentInChildren<SpriteRenderer>().bounds.max.y - transform.position.y + 0.25f;
+        barHeight = GetComponentInChildren<Renderer>().bounds.max.y - transform.position.y + 0.25f;
     }
     void LateUpdate()
     {
