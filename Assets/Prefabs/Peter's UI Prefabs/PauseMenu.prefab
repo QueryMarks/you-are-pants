@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7413077402076922430}
   - component: {fileID: 8156589825545223628}
   - component: {fileID: 8675886088115653102}
+  - component: {fileID: 4411824439669758112}
   m_Layer: 5
   m_Name: OptionsButton
   m_TagString: Untagged
@@ -133,6 +134,21 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &4411824439669758112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2319527792302681104}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
+  hoverScale: 1.06
+  pressScale: 0.95
+  labelPressOffset: 12
 --- !u!1 &2696482573749169552
 GameObject:
   m_ObjectHideFlags: 0
@@ -281,6 +297,7 @@ GameObject:
   - component: {fileID: 8629580137629020712}
   - component: {fileID: 3788687494267606091}
   - component: {fileID: 1271715380237060}
+  - component: {fileID: 7183163008178430422}
   m_Layer: 5
   m_Name: PausedCard
   m_TagString: Untagged
@@ -350,6 +367,20 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7183163008178430422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4380880948557431034}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a82a0b5f3bbc2d438526ffbbd5c1389, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPopIn
+  delay: 0
+  duration: 0.4
 --- !u!1 &4906914915343256480
 GameObject:
   m_ObjectHideFlags: 0
@@ -437,6 +468,7 @@ GameObject:
   - component: {fileID: 8035419657152817795}
   - component: {fileID: 8981402879651189935}
   - component: {fileID: 1291156670323191914}
+  - component: {fileID: 114924980430055252}
   m_Layer: 5
   m_Name: Main Menu Button
   m_TagString: Untagged
@@ -558,6 +590,21 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &114924980430055252
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4930609402156868972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
+  hoverScale: 1.06
+  pressScale: 0.95
+  labelPressOffset: 12
 --- !u!1 &4996154113795940699
 GameObject:
   m_ObjectHideFlags: 0
@@ -707,6 +754,7 @@ GameObject:
   - component: {fileID: 1252699686033452295}
   - component: {fileID: 3213095172556979701}
   - component: {fileID: 2880875894015099121}
+  - component: {fileID: 8631935040164492711}
   m_Layer: 5
   m_Name: Resume Button
   m_TagString: Untagged
@@ -828,6 +876,21 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8631935040164492711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5081641999169959702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
+  hoverScale: 1.06
+  pressScale: 0.95
+  labelPressOffset: 12
 --- !u!1 &5190917773358547622
 GameObject:
   m_ObjectHideFlags: 0
@@ -1341,6 +1404,7 @@ GameObject:
   - component: {fileID: 6661718062966966327}
   - component: {fileID: 3370073061015608771}
   - component: {fileID: 3580000481339286474}
+  - component: {fileID: 7359918688693076702}
   m_Layer: 5
   m_Name: QuitButton
   m_TagString: Untagged
@@ -1462,3 +1526,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &7359918688693076702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7114202076069694179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
+  hoverScale: 1.06
+  pressScale: 0.95
+  labelPressOffset: 12

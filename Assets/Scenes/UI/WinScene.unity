@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 51879402}
   - component: {fileID: 51879404}
   - component: {fileID: 51879403}
+  - component: {fileID: 51879405}
   m_Layer: 5
   m_Name: PantsSprite
   m_TagString: Untagged
@@ -194,6 +195,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 51879401}
   m_CullTransparentMesh: 1
+--- !u!114 &51879405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 51879401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIFloat
+  bobAmount: 10
+  bobPeriod: 1.6
+  swayDegrees: 4
+  swayPeriod: 2.8
+  phase: 0
+  riseSpeed: 0
+  wobble: 0
 --- !u!1 &53011760
 GameObject:
   m_ObjectHideFlags: 0
@@ -205,6 +225,7 @@ GameObject:
   - component: {fileID: 53011761}
   - component: {fileID: 53011763}
   - component: {fileID: 53011762}
+  - component: {fileID: 53011764}
   m_Layer: 5
   m_Name: Bubble 3
   m_TagString: Untagged
@@ -269,6 +290,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 53011760}
   m_CullTransparentMesh: 1
+--- !u!114 &53011764
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 53011760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIFloat
+  bobAmount: 0
+  bobPeriod: 3
+  swayDegrees: 0
+  swayPeriod: 3.1
+  phase: 0.34
+  riseSpeed: 52
+  wobble: 16
 --- !u!1 &120638189
 GameObject:
   m_ObjectHideFlags: 0
@@ -280,6 +320,7 @@ GameObject:
   - component: {fileID: 120638190}
   - component: {fileID: 120638192}
   - component: {fileID: 120638191}
+  - component: {fileID: 120638193}
   m_Layer: 5
   m_Name: Bubble 5
   m_TagString: Untagged
@@ -344,6 +385,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 120638189}
   m_CullTransparentMesh: 1
+--- !u!114 &120638193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 120638189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIFloat
+  bobAmount: 0
+  bobPeriod: 3
+  swayDegrees: 0
+  swayPeriod: 3.1
+  phase: 0.68
+  riseSpeed: 48
+  wobble: 16
 --- !u!1 &541605648
 GameObject:
   m_ObjectHideFlags: 0
@@ -355,6 +415,7 @@ GameObject:
   - component: {fileID: 541605649}
   - component: {fileID: 541605651}
   - component: {fileID: 541605650}
+  - component: {fileID: 541605652}
   m_Layer: 5
   m_Name: Bubble 1
   m_TagString: Untagged
@@ -419,6 +480,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 541605648}
   m_CullTransparentMesh: 1
+--- !u!114 &541605652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 541605648}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIFloat
+  bobAmount: 0
+  bobPeriod: 3
+  swayDegrees: 0
+  swayPeriod: 3.1
+  phase: 0
+  riseSpeed: 36
+  wobble: 16
 --- !u!1 &701445576
 GameObject:
   m_ObjectHideFlags: 0
@@ -431,6 +511,7 @@ GameObject:
   - component: {fileID: 701445580}
   - component: {fileID: 701445579}
   - component: {fileID: 701445578}
+  - component: {fileID: 701445581}
   m_Layer: 5
   m_Name: Restart
   m_TagString: Untagged
@@ -552,6 +633,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 701445576}
   m_CullTransparentMesh: 1
+--- !u!114 &701445581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 701445576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
+  hoverScale: 1.06
+  pressScale: 0.95
+  labelPressOffset: 12
 --- !u!1 &726885574
 GameObject:
   m_ObjectHideFlags: 0
@@ -700,6 +796,7 @@ GameObject:
   - component: {fileID: 760733882}
   - component: {fileID: 760733884}
   - component: {fileID: 760733883}
+  - component: {fileID: 760733885}
   m_Layer: 5
   m_Name: Bubble 2
   m_TagString: Untagged
@@ -764,6 +861,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 760733881}
   m_CullTransparentMesh: 1
+--- !u!114 &760733885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760733881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIFloat
+  bobAmount: 0
+  bobPeriod: 3
+  swayDegrees: 0
+  swayPeriod: 3.1
+  phase: 0.17
+  riseSpeed: 44
+  wobble: 16
 --- !u!1 &856982974
 GameObject:
   m_ObjectHideFlags: 0
@@ -1029,6 +1145,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 932419155}
+  - component: {fileID: 932419156}
   m_Layer: 5
   m_Name: Pants
   m_TagString: Untagged
@@ -1056,6 +1173,20 @@ RectTransform:
   m_AnchoredPosition: {x: -560, y: -300}
   m_SizeDelta: {x: 300, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &932419156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932419154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a82a0b5f3bbc2d438526ffbbd5c1389, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPopIn
+  delay: 0.45
+  duration: 0.5
 --- !u!1 &1070269938
 GameObject:
   m_ObjectHideFlags: 0
@@ -1244,6 +1375,7 @@ GameObject:
   - component: {fileID: 1348256957}
   - component: {fileID: 1348256959}
   - component: {fileID: 1348256958}
+  - component: {fileID: 1348256960}
   m_Layer: 5
   m_Name: Bubble 4
   m_TagString: Untagged
@@ -1308,6 +1440,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1348256956}
   m_CullTransparentMesh: 1
+--- !u!114 &1348256960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1348256956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIFloat
+  bobAmount: 0
+  bobPeriod: 3
+  swayDegrees: 0
+  swayPeriod: 3.1
+  phase: 0.51
+  riseSpeed: 30
+  wobble: 16
 --- !u!1 &1479191436
 GameObject:
   m_ObjectHideFlags: 0
@@ -1793,7 +1944,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'HIGHEST COMBO:'
+  m_text: 'BEST COMBO:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f25d9066f07abaa4f98252538a5f7439, type: 2}
   m_sharedMaterial: {fileID: 1307832571031400404, guid: f25d9066f07abaa4f98252538a5f7439, type: 2}
@@ -1904,8 +2055,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1574456931}
-  - {fileID: 1778478551}
   - {fileID: 1070269939}
+  - {fileID: 1778478551}
   - {fileID: 932419155}
   m_Father: {fileID: 925983575}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1963,6 +2114,7 @@ GameObject:
   - component: {fileID: 1778478551}
   - component: {fileID: 1778478553}
   - component: {fileID: 1778478552}
+  - component: {fileID: 1778478554}
   m_Layer: 5
   m_Name: WinCard
   m_TagString: Untagged
@@ -2032,6 +2184,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1778478550}
   m_CullTransparentMesh: 1
+--- !u!114 &1778478554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778478550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a82a0b5f3bbc2d438526ffbbd5c1389, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIPopIn
+  delay: 0.1
+  duration: 0.5
 --- !u!1 &1829452655
 GameObject:
   m_ObjectHideFlags: 0
