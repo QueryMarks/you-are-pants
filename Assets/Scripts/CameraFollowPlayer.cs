@@ -30,7 +30,10 @@ public class CameraFollowPlayer : MonoBehaviour
         }
         else
         {
-            backgroundImage.SetActive(false);
+            if (backgroundImage != null)
+            {
+                backgroundImage.SetActive(false);
+            }
         }
 
 
