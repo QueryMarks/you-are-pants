@@ -13,10 +13,9 @@ public class StateMachine : MonoBehaviour
 
     public void StateInit(State startState)
     {
-        if (startState != null)
-        {
+        
             currentState = startState;
-        }
+        
         startState.myObject = this.gameObject;
         startState.stateMachine = this;
         startState.Enter();
@@ -42,11 +41,14 @@ public class StateMachine : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //Debug.Log("Updating current state.");
-        currentState.Update();
+            //Debug.Log("Updating current state.");
+            currentState.Update();
     }
     void FixedUpdate()
     {
-        currentState.FixedUpdate();
+        if (currentState != null)
+        {
+            currentState.FixedUpdate();
+        }
     }
 }

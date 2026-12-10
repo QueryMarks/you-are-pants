@@ -167,7 +167,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Damager
   owner: {fileID: 7592088590908664865, guid: c6b526592a2b4434386eb47fcf1bb6fb, type: 3}
-  damageAlign: 0
+  damageAlign: 1
   damage: 10
   hitstun: 3
   knockback: {x: 0, y: 0, z: 0}
