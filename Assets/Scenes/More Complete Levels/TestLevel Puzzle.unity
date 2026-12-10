@@ -14830,6 +14830,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 968341919915122688, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1709096812, guid: 7bbe565754a8cbe438f461bb90fe2002, type: 3}
     - target: {fileID: 1411992199589467374, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
       propertyPath: m_Name
       value: Rusher Enemy
