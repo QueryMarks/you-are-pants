@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PuzzleButtons : MonoBehaviour
@@ -7,13 +8,22 @@ public class PuzzleButtons : MonoBehaviour
     [SerializeField] Vector3 respawnSpot = new Vector3(0,0,-1); //z = -1 means the button has no respawn spot! - Used because I cannot set Vector2 t NULL!
 
     [SerializeField] public float maxVelocity = 3f;
+    [SerializeField] public float maxVelocityPlayer = 6f;
     [SerializeField] public float slowDownVelocity = 0.6f;
-    [SerializeField] public float playerSpeedUpVelocity = 0.3f;
+    [SerializeField] public float playerSpeedUpVelocity = 1.2f;
     
     Collider col;
     bool state = false;     //Whether or not this puzzle box is standing in the correct state!
 
     Rigidbody rb;
+
+    private bool playerRiding = false;
+
+    private GameObject thePlayer = null;
+
+    private Rigidbody rgp = null;
+
+    private Vector3 previousVelocity = Vector3.zero;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -31,12 +41,28 @@ public class PuzzleButtons : MonoBehaviour
         {
             Debug.LogError("Failed to get Puzzle Button's Rigid Body!");
         }
+
+        if(thePlayer == null)
+        {
+            thePlayer = GameObject.FindGameObjectsWithTag("ThePlayer")[1]; //[0] is the body, not the Empty Game Object - ME
+
+            if(thePlayer == null)
+            {
+                Debug.LogError("Failed to find the player in a Puzzle Button!");
+            }
+
+            rgp = thePlayer.GetComponent<Rigidbody>();
+
+            if(rgp == null)
+            {
+                Debug.LogError("Failed to find the player's rigid body!");
+            }
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
-
         //If the box I am assigned to is ontop of me
         //Change my state to true! - meaning the the thing is complete!
 
@@ -76,19 +102,48 @@ public class PuzzleButtons : MonoBehaviour
     {
         float newX;
 
-        if(rb.linearVelocity.x >= maxVelocity)
+        if(playerRiding == true)
         {
-            //Debug.Log("Slowing on the right!");
-            newX = rb.linearVelocity.x - slowDownVelocity;
-            rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
-        
+            //Debug.Log("Max: " + maxVelocityPlayer);
+            if(rb.linearVelocity.x >= maxVelocityPlayer)
+            {
+                //Debug.Log("Slowing on the right!");
+                newX = rb.linearVelocity.x - slowDownVelocity;
+                rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
+            
+            }
+            else if(rb.linearVelocity.x  <= -1 * maxVelocityPlayer)
+            {
+                //Debug.Log("Slowing on the left!");
+                newX = rb.linearVelocity.x + slowDownVelocity;
+                rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
+            }
+
+           
+            
         }
-        else if(rb.linearVelocity.x  <= -1 * maxVelocity)
+        else
         {
-            //Debug.Log("Slowing on the left!");
-            newX = rb.linearVelocity.x + slowDownVelocity;
-            rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
+            if(rb.linearVelocity.x >= maxVelocity)
+            {
+                //Debug.Log("Slowing on the right!");
+                newX = rb.linearVelocity.x - slowDownVelocity;
+                rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
+            
+            }
+            else if(rb.linearVelocity.x  <= -1 * maxVelocity)
+            {
+                //Debug.Log("Slowing on the left!");
+                newX = rb.linearVelocity.x + slowDownVelocity;
+                rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
+            }
+            else
+            {
+                rb.linearVelocity = Vector3.zero;
+            }
         }
+
+
     }
 
     public bool GetButtonState()
@@ -124,6 +179,10 @@ public class PuzzleButtons : MonoBehaviour
 
 
         }
+        else if(collision.gameObject.tag.Equals("ThePlayer"))
+        {
+            playerRiding = true;
+        }
         else 
         {
 
@@ -132,24 +191,44 @@ public class PuzzleButtons : MonoBehaviour
 
     public void OnCollisionStay(Collision collision)
     {
-         float newX;
+        float newX;
 
         if(collision.gameObject.tag.Equals("ThePlayer"))
         {
+            playerRiding = true;
             //Do stuff here to check where the player is and apply a speed up based on the edge of the box
 
-            if(collision.transform.position.x >= col.bounds.center.x)
+            if(collision.transform.position.x >= col.bounds.center.x + 0.5f)
             {
                 //Debug.Log("Speeding up right!");
                 newX = rb.linearVelocity.x + playerSpeedUpVelocity;
+                previousVelocity = rb.linearVelocity;
+                rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
+            }
+            else if (collision.transform.position.x <= col.bounds.center.x - 0.5f)
+            {
+                //Debug.Log("Speedin up left!");
+                newX = rb.linearVelocity.x - playerSpeedUpVelocity;
+                previousVelocity = rb.linearVelocity;
                 rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
             }
             else
             {
-                //Debug.Log("Speedin up left!");
-                newX = rb.linearVelocity.x - playerSpeedUpVelocity;
-                rb.linearVelocity = new Vector3(newX,rb.linearVelocity.y,rb.linearVelocity.z);
+                //Player is standing in the dead center, let the cart move on its own - ME
+                //Debug.Log(previousVelocity);
+                rb.linearVelocity = previousVelocity;
             }
+            //Debug.Log("Velocity: " + rb.linearVelocity);
+
+            
+        }
+    }
+
+    public void OnCollisionExit(Collision collision)
+    {
+        if(collision.gameObject.tag.Equals("ThePlayer"))
+        {
+            playerRiding = false;   
         }
     }
 
