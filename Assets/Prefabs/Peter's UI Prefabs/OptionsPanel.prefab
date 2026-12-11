@@ -1510,6 +1510,7 @@ GameObject:
   - component: {fileID: 5628156677091069094}
   - component: {fileID: 5595598069115004355}
   - component: {fileID: 3364908255416346565}
+  - component: {fileID: 7878809175592486151}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -1643,9 +1644,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 5628156677091069094}
+  normalColor: {r: 0.9411765, g: 0.68235296, b: 0.9843137, a: 1}
+  HoverColor: {r: 0.9019608, g: 0.4, b: 0.9843137, a: 1}
+  outline: {fileID: 7878809175592486151}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &7878809175592486151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8359260696898758883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &8517859445279933620
 GameObject:
   m_ObjectHideFlags: 0

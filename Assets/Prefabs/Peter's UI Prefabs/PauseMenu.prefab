@@ -88,6 +88,7 @@ GameObject:
   - component: {fileID: 8156589825545223628}
   - component: {fileID: 8675886088115653102}
   - component: {fileID: 4411824439669758112}
+  - component: {fileID: 8525994512261819537}
   m_Layer: 5
   m_Name: OptionsButton
   m_TagString: Untagged
@@ -113,7 +114,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 32}
-  m_SizeDelta: {x: 520, y: 112}
+  m_SizeDelta: {x: 520, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7413077402076922430
 CanvasRenderer:
@@ -221,9 +222,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 8156589825545223628}
+  normalColor: {r: 0.14901961, g: 0.5058824, b: 0.5803922, a: 1}
+  HoverColor: {r: 0.1254902, g: 0.64705884, b: 0.75686276, a: 1}
+  outline: {fileID: 8525994512261819537}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &8525994512261819537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2319527792302681104}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &2696482573749169552
 GameObject:
   m_ObjectHideFlags: 0
@@ -545,6 +565,7 @@ GameObject:
   - component: {fileID: 8981402879651189935}
   - component: {fileID: 1291156670323191914}
   - component: {fileID: 114924980430055252}
+  - component: {fileID: 5118335889780507291}
   m_Layer: 5
   m_Name: Main Menu Button
   m_TagString: Untagged
@@ -570,7 +591,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -96}
-  m_SizeDelta: {x: 520, y: 112}
+  m_SizeDelta: {x: 520, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8035419657152817795
 CanvasRenderer:
@@ -678,9 +699,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 8981402879651189935}
+  normalColor: {r: 0.9411765, g: 0.68235296, b: 0.9843137, a: 1}
+  HoverColor: {r: 0.9019608, g: 0.4, b: 0.9843137, a: 1}
+  outline: {fileID: 5118335889780507291}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &5118335889780507291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4930609402156868972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &4996154113795940699
 GameObject:
   m_ObjectHideFlags: 0
@@ -831,6 +871,7 @@ GameObject:
   - component: {fileID: 3213095172556979701}
   - component: {fileID: 2880875894015099121}
   - component: {fileID: 8631935040164492711}
+  - component: {fileID: 1958714342583972713}
   m_Layer: 5
   m_Name: Resume Button
   m_TagString: Untagged
@@ -856,7 +897,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 160}
-  m_SizeDelta: {x: 520, y: 112}
+  m_SizeDelta: {x: 520, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1252699686033452295
 CanvasRenderer:
@@ -964,9 +1005,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 3213095172556979701}
+  normalColor: {r: 0.14901961, g: 0.5058824, b: 0.5803922, a: 1}
+  HoverColor: {r: 0.1254902, g: 0.64705884, b: 0.75686276, a: 1}
+  outline: {fileID: 1958714342583972713}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &1958714342583972713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5081641999169959702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &5190917773358547622
 GameObject:
   m_ObjectHideFlags: 0
@@ -1481,6 +1541,7 @@ GameObject:
   - component: {fileID: 3370073061015608771}
   - component: {fileID: 3580000481339286474}
   - component: {fileID: 7359918688693076702}
+  - component: {fileID: 5623179338588279650}
   m_Layer: 5
   m_Name: QuitButton
   m_TagString: Untagged
@@ -1506,7 +1567,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -224}
-  m_SizeDelta: {x: 520, y: 112}
+  m_SizeDelta: {x: 520, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6661718062966966327
 CanvasRenderer:
@@ -1614,6 +1675,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 3370073061015608771}
+  normalColor: {r: 0, g: 0, b: 0, a: 1}
+  HoverColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+  outline: {fileID: 5623179338588279650}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &5623179338588279650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7114202076069694179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.32941177, g: 0.32941177, b: 0.32941177, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1

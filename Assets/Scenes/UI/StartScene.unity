@@ -470,6 +470,7 @@ GameObject:
   - component: {fileID: 154091884}
   - component: {fileID: 154091883}
   - component: {fileID: 154091886}
+  - component: {fileID: 154091887}
   m_Layer: 5
   m_Name: OptionsButton
   m_TagString: Untagged
@@ -495,7 +496,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -191}
-  m_SizeDelta: {x: 580, y: 112}
+  m_SizeDelta: {x: 580, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &154091883
 MonoBehaviour:
@@ -603,9 +604,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 154091884}
+  normalColor: {r: 0.14901961, g: 0.5058824, b: 0.5803922, a: 1}
+  HoverColor: {r: 0.12450689, g: 0.6480236, b: 0.7584905, a: 1}
+  outline: {fileID: 154091887}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &154091887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 154091881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &181943075
 GameObject:
   m_ObjectHideFlags: 0
@@ -1378,6 +1398,7 @@ GameObject:
   - component: {fileID: 461667223}
   - component: {fileID: 461667222}
   - component: {fileID: 461667225}
+  - component: {fileID: 461667226}
   m_Layer: 5
   m_Name: TutorialButton
   m_TagString: Untagged
@@ -1403,7 +1424,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 237}
-  m_SizeDelta: {x: 580, y: 128}
+  m_SizeDelta: {x: 580, y: 116}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &461667222
 MonoBehaviour:
@@ -1499,9 +1520,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 461667223}
+  normalColor: {r: 0.9411765, g: 0.68235296, b: 0.9843137, a: 1}
+  HoverColor: {r: 0.90128165, g: 0.39953715, b: 0.98490566, a: 1}
+  outline: {fileID: 461667226}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &461667226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 461667220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &465383840
 GameObject:
   m_ObjectHideFlags: 0
@@ -1855,6 +1895,7 @@ GameObject:
   - component: {fileID: 701445579}
   - component: {fileID: 701445578}
   - component: {fileID: 701445581}
+  - component: {fileID: 701445582}
   m_Layer: 5
   m_Name: StartButton
   m_TagString: Untagged
@@ -1880,7 +1921,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 95}
-  m_SizeDelta: {x: 580, y: 128}
+  m_SizeDelta: {x: 580, y: 116}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &701445578
 MonoBehaviour:
@@ -1988,9 +2029,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 701445579}
+  normalColor: {r: 0.9411765, g: 0.68235296, b: 0.9843137, a: 1}
+  HoverColor: {r: 0.9019608, g: 0.4, b: 0.9843137, a: 1}
+  outline: {fileID: 701445582}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &701445582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 701445576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &791354674
 GameObject:
   m_ObjectHideFlags: 0
@@ -3377,6 +3437,7 @@ GameObject:
   - component: {fileID: 1220939963}
   - component: {fileID: 1220939962}
   - component: {fileID: 1220939965}
+  - component: {fileID: 1220939966}
   m_Layer: 5
   m_Name: StartButton (1)
   m_TagString: Untagged
@@ -3402,7 +3463,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -47.000004}
-  m_SizeDelta: {x: 580, y: 128}
+  m_SizeDelta: {x: 580, y: 116}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1220939962
 MonoBehaviour:
@@ -3510,9 +3571,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 1220939963}
+  normalColor: {r: 0.9411765, g: 0.68235296, b: 0.9843137, a: 1}
+  HoverColor: {r: 0.9019608, g: 0.4, b: 0.9843137, a: 1}
+  outline: {fileID: 1220939966}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &1220939966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1220939960}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1255836629
 GameObject:
   m_ObjectHideFlags: 0
@@ -4797,6 +4877,7 @@ GameObject:
   - component: {fileID: 1799279113}
   - component: {fileID: 1799279112}
   - component: {fileID: 1799279115}
+  - component: {fileID: 1799279116}
   m_Layer: 5
   m_Name: QuitButton
   m_TagString: Untagged
@@ -4822,7 +4903,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -318}
-  m_SizeDelta: {x: 580, y: 112}
+  m_SizeDelta: {x: 580, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1799279112
 MonoBehaviour:
@@ -4930,9 +5011,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdecee5770c22084ca8c73644c2b788b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtonJuice
-  hoverScale: 1.06
-  pressScale: 0.95
-  labelPressOffset: 12
+  BGImage: {fileID: 1799279113}
+  normalColor: {r: 0, g: 0, b: 0, a: 1}
+  HoverColor: {r: 0.19999999, g: 0.19886792, b: 0.19886792, a: 1}
+  outline: {fileID: 1799279116}
+  glowColor: {r: 1, g: 1, b: 1, a: 1}
+  pulseSpeed: 2
+  ScaleRate: 1.1
+--- !u!114 &1799279116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1799279110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.32941177, g: 0.32941177, b: 0.32941177, a: 1}
+  m_EffectDistance: {x: 8, y: 8}
+  m_UseGraphicAlpha: 0
 --- !u!1 &1799662181
 GameObject:
   m_ObjectHideFlags: 0
