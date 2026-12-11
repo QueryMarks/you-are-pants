@@ -11,21 +11,26 @@ public abstract class Enemy : MonoBehaviour
     private GameObject myObject;
     public GameObject player;
     public int facing = 1;
-    private Transform hpBar;
-    private Transform hpFill;
-    private float barHeight;
+
+    private TextMeshProUGUI tmp;
+
+    private GameObject hpCon;
+    private RectTransform rect;
+
+    private float currentHealth;
     private float maxHealth;
+    [SerializeField] FloatingHealthBar healthBar;
 
     [SerializeField] GameObject hpPickup;
     [SerializeField] GameObject invinciblePickup;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Start()
     {
-        if(player == null)
+        if (player == null)
         {
             player = GameObject.FindGameObjectsWithTag("ThePlayer")[0];
 
-            if(player == null)
+            if (player == null)
             {
                 Debug.LogError("Failed to find the player!");
             }
@@ -36,49 +41,71 @@ public abstract class Enemy : MonoBehaviour
         enemyRigid = GetComponent<Rigidbody>();
         myObject = this.gameObject;
 
-        if(hpPickup == null)
+        if (hpPickup == null)
         {
             hpPickup = Resources.Load<GameObject>("Pickups/PickupHealth");
 
-            if(hpPickup == null)
+            if (hpPickup == null)
             {
                 Debug.LogError("Enemy does not have access to the HP Pickup Prefab!");
             }
-            
+
         }
 
-        if(invinciblePickup == null)
+        if (invinciblePickup == null)
         {
             invinciblePickup = Resources.Load<GameObject>("Pickups/PickupInvincible");
 
-            if(invinciblePickup == null)
+            if (invinciblePickup == null)
             {
                 Debug.LogError("Enemy does not have access to the Invincible Pickup Prefab!");
             }
         }
-        maxHealth = health.GetHealth();
-        CreateHealthBar();
-    }
-    void CreateHealthBar()
-    {
-        hpBar = new GameObject(name + " HP Bar").transform;
-        SpriteRenderer back = hpBar.gameObject.AddComponent<SpriteRenderer>();
-        back.sprite = Resources.Load<Sprite>("EnemyHP/hp_back");
-        back.sortingOrder = 50;
 
-        hpFill = new GameObject("Fill").transform;
-        hpFill.SetParent(hpBar, false);
-        hpFill.localPosition = new Vector3(-8f / 24f, 0f, -0.01f);
-        SpriteRenderer fill = hpFill.gameObject.AddComponent<SpriteRenderer>();
-        fill.sprite = Resources.Load<Sprite>("EnemyHP/hp_fill");
-        fill.sortingOrder = 51;
-        barHeight = GetComponentInChildren<SpriteRenderer>().bounds.max.y - transform.position.y + 0.25f;
+
+
+        //Debug.Log("NAME: "+myObject.name+"\nPosition: " + myObject.transform.position);
+        maxHealth = health.GetHealth();
+        currentHealth = maxHealth;
+
+        hpCon = new GameObject("Enemy HP");
+        hpCon.transform.SetParent(FindAnyObjectByType<Canvas>().transform, (Transform)null);
+        tmp = hpCon.AddComponent<TextMeshProUGUI>();
+
+        // tmp.text = currentHealth.ToString() + "/" + maxHealth.ToString();
+        if (healthBar == null) Debug.LogError(name + " has no FloatingHealthBar assigned", this);
+        healthBar.UpdateHealthBar(currentHealth, maxHealth);
+
+        tmp.fontSize = 36;
+        tmp.color = Color.white;
+        tmp.transform.localPosition = new Vector3(myObject.transform.position.x, myObject.transform.position.y + 1.5f, myObject.transform.position.z);//new Vector3(0, 1.5f, 0);
+                                                                                                                                                      //Debug.Log(tmp.transform.position);
+
+        tmp.transform.rotation = Quaternion.identity;
+        tmp.alignment = TextAlignmentOptions.Center;
+
+        rect = hpCon.GetComponent<RectTransform>();
+        rect.sizeDelta = new Vector2(300, 100);
+        rect.anchoredPosition = Vector2.zero;
+        rect.transform.localPosition = new Vector3(myObject.transform.position.x, myObject.transform.position.y + 1.5f, myObject.transform.position.z);
     }
-    void LateUpdate()
+
+    // Update is called once per frame
+    void Update()
     {
-        hpBar.position = transform.position + Vector3.up * barHeight;
-        hpFill.localScale = new Vector3(Mathf.Clamp01(health.GetHealth() / maxHealth), 1f, 1f);
+
+
     }
+
+    void FixedUpdate()
+    {
+        Vector3 screenPos = Camera.main.WorldToScreenPoint(myObject.transform.position + new Vector3(0, 1.5f, 0));
+        currentHealth = health.GetHealth();
+        // tmp.text = currentHealth.ToString() + "/" + maxHealth.ToString();
+        healthBar.UpdateHealthBar(currentHealth, maxHealth);
+        rect.position = screenPos;
+    }
+
     public void Die()
     {
         //Debug.Log("dying");
@@ -105,7 +132,7 @@ public abstract class Enemy : MonoBehaviour
         if (faceRight)
         {
             facing = 1;
-            
+
         }
         else
         {
@@ -117,13 +144,9 @@ public abstract class Enemy : MonoBehaviour
 
     public void KillUI()
     {
-        Destroy(gameObject);
+        Destroy(tmp);//.gameObject.SetActive(false);
+        Destroy(hpCon);//.SetActive(false);
+        Destroy(gameObject);//.SetActive(false);
     }
-    void OnDestroy()
-    {
-        if (hpBar != null)
-        {
-            Destroy(hpBar.gameObject);
-        }
-    }
+
 }

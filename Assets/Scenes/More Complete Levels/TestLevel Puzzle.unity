@@ -380,9 +380,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4240400046428986678, guid: 7b3860969766e1a41a57a6831a33480a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6577969463032301180, guid: 7b3860969766e1a41a57a6831a33480a, type: 3}
       propertyPath: m_Name
       value: CE Fixed
+      objectReference: {fileID: 0}
+    - target: {fileID: 9077832110806802349, guid: 7b3860969766e1a41a57a6831a33480a, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9077832110806802349, guid: 7b3860969766e1a41a57a6831a33480a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -404,6 +416,10 @@ PrefabInstance:
     - target: {fileID: 1121976531230497832, guid: 48e976bed7470ae45b1fa11a30120a36, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1309991132626317407, guid: 48e976bed7470ae45b1fa11a30120a36, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0.02999878
       objectReference: {fileID: 0}
     - target: {fileID: 6583418733464973418, guid: 48e976bed7470ae45b1fa11a30120a36, type: 3}
       propertyPath: m_LocalPosition.x
@@ -443,6 +459,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6583418733464973418, guid: 48e976bed7470ae45b1fa11a30120a36, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7383316150562243314, guid: 48e976bed7470ae45b1fa11a30120a36, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7383316150562243314, guid: 48e976bed7470ae45b1fa11a30120a36, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7569319618723974688, guid: 48e976bed7470ae45b1fa11a30120a36, type: 3}
+      propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -14841,6 +14869,18 @@ PrefabInstance:
     - target: {fileID: 1411992199589467374, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
       propertyPath: m_Name
       value: Rusher Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 2483400329407989604, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721503482622784486, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721503482622784486, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7818813755328319973, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
       propertyPath: m_LocalPosition.x
