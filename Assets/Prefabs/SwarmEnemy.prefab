@@ -86,7 +86,7 @@ MonoBehaviour:
   stateMachine: {fileID: 0}
   player: {fileID: 0}
   facing: 1
-  healthBar: {fileID: 0}
+  healthBar: {fileID: 4325978956857991179}
   hpPickup: {fileID: 215830226121053140, guid: a55bac34f1510754b89cf1130f41817e, type: 3}
   invinciblePickup: {fileID: 215830226121053140, guid: ae5a4049a0d1c8541a0c2dde40b882d9, type: 3}
   chaseDistance: 10
@@ -618,6 +618,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   slider: {fileID: 6934077270709012579}
+  camera: {fileID: 0}
+  target: {fileID: 6583418733464973418}
 --- !u!1 &8401531211154399080
 GameObject:
   m_ObjectHideFlags: 0

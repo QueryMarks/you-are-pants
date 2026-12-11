@@ -268,6 +268,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingHealthBar
   slider: {fileID: 6573373666977549717}
+  camera: {fileID: 0}
+  target: {fileID: 1562194619674041311}
 --- !u!1 &2561619724044921921
 GameObject:
   m_ObjectHideFlags: 0
@@ -603,7 +605,7 @@ MonoBehaviour:
   stateMachine: {fileID: 0}
   player: {fileID: 0}
   facing: 1
-  healthBar: {fileID: 0}
+  healthBar: {fileID: 4744730806487913432}
   hpPickup: {fileID: 0}
   invinciblePickup: {fileID: 0}
   projectilePrefab: {fileID: 3978325748283405655, guid: 2f990438eb404ee468ae4b29fbad16d1, type: 3}

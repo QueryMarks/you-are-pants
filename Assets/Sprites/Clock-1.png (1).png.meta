@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e4f5a0b2aa65b764aa3a96795a57b99c
+guid: 3f1c7d0339a0b5741ba5d3c7ad285fee
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5513019658919644685
-    second: icon_enemy_0
+      213: -7175696515278669961
+    second: Clock-1.png (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -53,7 +53,7 @@ TextureImporter:
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
-  spriteGenerateFallbackPhysicsShape: 1
+  spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
   spriteTessellationDetail: -1
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: icon_enemy_0
+      name: Clock-1.png (1)_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 66
-        height: 60
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d0e86a9ab2e228c40800000000000000
-      internalID: 5513019658919644685
+      spriteID: 7777ecea90eca6c90800000000000000
+      internalID: -7175696515278669961
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      icon_enemy_0: 5513019658919644685
+      Clock-1.png (1)_0: -7175696515278669961
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

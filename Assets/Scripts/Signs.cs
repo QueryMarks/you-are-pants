@@ -26,7 +26,7 @@ public class Signs : MonoBehaviour
     {
         //Debug.Log(transform.position);
         hpCon = new GameObject("Sign Text");
-        hpCon.transform.SetParent(FindAnyObjectByType<Canvas>().transform,false);
+        hpCon.transform.SetParent(GameObject.FindWithTag("HUD").transform, false);
         tmp = hpCon.AddComponent<TextMeshProUGUI>();
 
         tmp.text = signText;

@@ -69,11 +69,10 @@ public abstract class Enemy : MonoBehaviour
         currentHealth = maxHealth;
 
         hpCon = new GameObject("Enemy HP");
-        hpCon.transform.SetParent(FindAnyObjectByType<Canvas>().transform, (Transform)null);
+        hpCon.transform.SetParent(GameObject.FindWithTag("HUD").transform, (Transform)null);
         tmp = hpCon.AddComponent<TextMeshProUGUI>();
 
         // tmp.text = currentHealth.ToString() + "/" + maxHealth.ToString();
-        if (healthBar == null) Debug.LogError(name + " has no FloatingHealthBar assigned", this);
         healthBar.UpdateHealthBar(currentHealth, maxHealth);
 
         tmp.fontSize = 36;
@@ -140,6 +139,12 @@ public abstract class Enemy : MonoBehaviour
             facing = -1;
         }
         myObject.transform.localScale = new Vector3(facing, 1, 1);
+        if (healthBar != null)
+        {
+            Vector3 s = healthBar.transform.localScale;
+            s.x = Mathf.Abs(s.x) * facing;
+            healthBar.transform.localScale = s;
+        }
     }
 
     public void KillUI()

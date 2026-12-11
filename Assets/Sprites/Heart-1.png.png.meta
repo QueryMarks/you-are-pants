@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c63e113a3f020a44faba1780e3cc63ff
+guid: 57a62e828d19cc94186a70478dd9dc09
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7097123367695304140
-    second: icon_heart_0
+      213: 4489697753634051229
+    second: Heart-1.png_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +52,7 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteBorder: {x: 4, y: 6, z: 4, w: 7}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
@@ -113,23 +113,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: icon_heart_0
+      name: Heart-1.png_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 66
-        height: 60
+        x: 3
+        y: 5
+        width: 26
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 43ab56536e3f18d90800000000000000
-      internalID: -7097123367695304140
+      spriteID: d941a3ac15c9e4e30800000000000000
+      internalID: 4489697753634051229
       vertices: []
       indices: 
       edges: []
@@ -139,7 +139,7 @@ TextureImporter:
     physicsShape: []
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
-    internalID: 0
+    internalID: 1537655665
     vertices: []
     indices: 
     edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      icon_heart_0: -7097123367695304140
+      Heart-1.png_0: 4489697753634051229
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

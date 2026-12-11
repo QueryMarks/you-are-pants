@@ -1705,13 +1705,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 3
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0.78
-  riseSpeed: 60
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &590499129
 GameObject:
   m_ObjectHideFlags: 0
@@ -1875,13 +1870,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 3
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0.39
-  riseSpeed: 46
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &701445576
 GameObject:
   m_ObjectHideFlags: 0
@@ -2236,13 +2226,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 3
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0.13
-  riseSpeed: 52
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &812625823
 GameObject:
   m_ObjectHideFlags: 0
@@ -2331,13 +2316,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 2.4
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0.65
-  riseSpeed: 40
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &856982974
 GameObject:
   m_ObjectHideFlags: 0
@@ -2758,13 +2738,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 3
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0
-  riseSpeed: 38
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &963884210
 GameObject:
   m_ObjectHideFlags: 0
@@ -3417,13 +3392,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 3
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0.52
-  riseSpeed: 26
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &1220939960
 GameObject:
   m_ObjectHideFlags: 0
@@ -4285,13 +4255,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 3
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0.91
-  riseSpeed: 34
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &1513186523
 GameObject:
   m_ObjectHideFlags: 0
@@ -4771,7 +4736,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b9a688b05162dc14585cd5f89c74d130, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 2
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5121,13 +5086,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33910d960fe198648942dbdf94cd4f80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
-  bobAmount: 0
-  bobPeriod: 3
-  swayDegrees: 0
-  swayPeriod: 3.1
-  phase: 0.26
-  riseSpeed: 30
-  wobble: 18
+  speed: 2
+  height: 5
 --- !u!1 &2120933020
 GameObject:
   m_ObjectHideFlags: 0

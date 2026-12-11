@@ -103,6 +103,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingHealthBar
   slider: {fileID: 3584708904059670878}
+  camera: {fileID: 0}
+  target: {fileID: 7818813755328319973}
 --- !u!1 &1411992199589467374
 GameObject:
   m_ObjectHideFlags: 0
@@ -188,7 +190,7 @@ MonoBehaviour:
   stateMachine: {fileID: 0}
   player: {fileID: 0}
   facing: 1
-  healthBar: {fileID: 0}
+  healthBar: {fileID: 3738046799980316435}
   hpPickup: {fileID: 215830226121053140, guid: a55bac34f1510754b89cf1130f41817e, type: 3}
   invinciblePickup: {fileID: 215830226121053140, guid: ae5a4049a0d1c8541a0c2dde40b882d9, type: 3}
   chaseDistance: 10
