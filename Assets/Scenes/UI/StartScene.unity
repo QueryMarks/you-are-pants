@@ -1707,6 +1707,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &590499129
 GameObject:
   m_ObjectHideFlags: 0
@@ -1872,6 +1873,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &701445576
 GameObject:
   m_ObjectHideFlags: 0
@@ -2052,7 +2054,6 @@ GameObject:
   - component: {fileID: 791354675}
   - component: {fileID: 791354677}
   - component: {fileID: 791354676}
-  - component: {fileID: 791354678}
   m_Layer: 5
   m_Name: MenuCard
   m_TagString: Untagged
@@ -2124,20 +2125,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 791354674}
   m_CullTransparentMesh: 1
---- !u!114 &791354678
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 791354674}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a82a0b5f3bbc2d438526ffbbd5c1389, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  delay: 0.15
-  duration: 0.5
 --- !u!1 &793582394
 GameObject:
   m_ObjectHideFlags: 0
@@ -2228,6 +2215,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &812625823
 GameObject:
   m_ObjectHideFlags: 0
@@ -2318,6 +2306,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &856982974
 GameObject:
   m_ObjectHideFlags: 0
@@ -2740,6 +2729,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &963884210
 GameObject:
   m_ObjectHideFlags: 0
@@ -2824,7 +2814,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 976311349}
-  - component: {fileID: 976311350}
   m_Layer: 5
   m_Name: Player
   m_TagString: Untagged
@@ -2853,20 +2842,6 @@ RectTransform:
   m_AnchoredPosition: {x: -450, y: -252}
   m_SizeDelta: {x: 520, y: 520}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &976311350
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 976311348}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a82a0b5f3bbc2d438526ffbbd5c1389, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIPopIn
-  delay: 0.25
-  duration: 0.55
 --- !u!1 &1033529561
 GameObject:
   m_ObjectHideFlags: 0
@@ -3394,6 +3369,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &1220939960
 GameObject:
   m_ObjectHideFlags: 0
@@ -4257,6 +4233,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &1513186523
 GameObject:
   m_ObjectHideFlags: 0
@@ -5088,6 +5065,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIFloat
   speed: 2
   height: 5
+  width: 5
 --- !u!1 &2120933020
 GameObject:
   m_ObjectHideFlags: 0
@@ -5493,7 +5471,8 @@ PrefabInstance:
       propertyPath: checkPaddingRequired
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4841979092394594241, guid: 49cae182280c33a4490e9614cfb4ce20, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

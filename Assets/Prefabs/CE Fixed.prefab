@@ -268,8 +268,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingHealthBar
   slider: {fileID: 6573373666977549717}
-  camera: {fileID: 0}
-  target: {fileID: 1562194619674041311}
 --- !u!1 &2561619724044921921
 GameObject:
   m_ObjectHideFlags: 0
@@ -419,7 +417,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.88848346, g: 0.93207544, b: 0.6313492, a: 1}
+  m_Color: {r: 0.9882353, g: 0.5137255, b: 0.89411765, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

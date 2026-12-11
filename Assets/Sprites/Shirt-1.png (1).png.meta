@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b9a688b05162dc14585cd5f89c74d130
+guid: 34b3bd8cf708aa843b209d8c5ecc6a7f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3982358916377559898
-    second: bg_twill_0
+      213: -8868494468996068127
+    second: Shirt-1.png (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +52,7 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteBorder: {x: 6, y: 12, z: 6, w: 14}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
@@ -113,23 +113,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: bg_twill_0
+      name: Shirt-1.png (1)_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 64
-        height: 64
+        x: 5
+        y: 11
+        width: 54
+        height: 40
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a534bc2c55e244730800000000000000
-      internalID: 3982358916377559898
+      spriteID: 1ec09fa8447cce480800000000000000
+      internalID: -8868494468996068127
       vertices: []
       indices: 
       edges: []
@@ -139,7 +139,7 @@ TextureImporter:
     physicsShape: []
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
-    internalID: 0
+    internalID: 1537655665
     vertices: []
     indices: 
     edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      bg_twill_0: 3982358916377559898
+      Shirt-1.png (1)_0: -8868494468996068127
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

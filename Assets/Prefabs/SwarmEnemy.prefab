@@ -462,7 +462,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.51020867, g: 0.96981126, b: 0.17383398, a: 1}
+  m_Color: {r: 0.98490566, g: 0.5110359, b: 0.89389694, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -618,8 +618,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   slider: {fileID: 6934077270709012579}
-  camera: {fileID: 0}
-  target: {fileID: 6583418733464973418}
 --- !u!1 &8401531211154399080
 GameObject:
   m_ObjectHideFlags: 0
