@@ -191,9 +191,9 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 9e1a4108b2e4b0d40924235e1f95cb46, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 50c83f82f75568c4aa93685783bf8dbe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 0.2, y: 0.2}
@@ -269,7 +269,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: b2143f0b9c223d94fb1beb8c8b12195d, type: 2}
+  - {fileID: 2100000, guid: 7358fd98c7ebcaf4b9048034b367ed79, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

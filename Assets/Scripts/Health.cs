@@ -26,7 +26,6 @@ public class Health : MonoBehaviour
             return;
         }
         stunTimer = damager.hitstun;
-        HitFX.OnDamaged(this, damager);
 
         if (stateMachine != null)
         {

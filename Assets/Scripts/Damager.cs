@@ -20,22 +20,6 @@ public class Damager : MonoBehaviour
 
     Player player;
 
-    bool isMeleeHitbox;
-    void Awake()
-    {
-        MeshRenderer mesh = GetComponent<MeshRenderer>();
-        isMeleeHitbox = GetComponent<Rigidbody>() == null && mesh != null;
-        if (isMeleeHitbox) mesh.enabled = false;
-    }
-
-    void OnEnable()
-    {
-        if (!isMeleeHitbox) return;
-        SphereCollider sphere = GetComponent<SphereCollider>();
-        float radius = sphere != null ? sphere.radius * Mathf.Abs(transform.lossyScale.x) : 0.5f;
-        HitFX.Swipe(transform, radius, damageAlign);
-    }
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
