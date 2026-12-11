@@ -4171,6 +4171,8 @@ MonoBehaviour:
   player: {fileID: 0}
   cameraZDistance: -10
   minChaseDistance: 0.05
+  backgroundImage: {fileID: 0}
+  isTest: 0
 --- !u!114 &539354328
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15343,7 +15345,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 844449985722512728, guid: 9c7ad798e97dd2d4f93640d4628ef8d4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -69.3
+      value: -145.3
       objectReference: {fileID: 0}
     - target: {fileID: 844449985722512728, guid: 9c7ad798e97dd2d4f93640d4628ef8d4, type: 3}
       propertyPath: m_LocalPosition.y
