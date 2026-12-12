@@ -17,6 +17,11 @@ public class MainMenu : MonoBehaviour
         SceneManager.LoadSceneAsync("TestLevel Parkou");
     }
 
+        public void PlayTutorial()
+    {
+        SceneManager.LoadSceneAsync("Tutorial");
+    }
+
     public void OpenOptions()
     {
         mainMenuPanel.SetActive(false);
