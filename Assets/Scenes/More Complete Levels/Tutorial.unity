@@ -684,6 +684,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0322641669d5940459dfb9e50122b377, type: 3}
+--- !u!114 &152760958 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7756526002461960552, guid: 49cae182280c33a4490e9614cfb4ce20, type: 3}
+  m_PrefabInstance: {fileID: 1109977080}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &185310740
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -934,6 +945,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3930283609489574631, guid: 1d9c47ad350428c49ab5adadcbde644e, type: 3}
+      propertyPath: sfxSlider
+      value: 
+      objectReference: {fileID: 1275693180}
+    - target: {fileID: 3930283609489574631, guid: 1d9c47ad350428c49ab5adadcbde644e, type: 3}
+      propertyPath: musicSlider
+      value: 
+      objectReference: {fileID: 152760958}
+    - target: {fileID: 3930283609489574631, guid: 1d9c47ad350428c49ab5adadcbde644e, type: 3}
+      propertyPath: optionsPanel
+      value: 
+      objectReference: {fileID: 2120756455}
     - target: {fileID: 6680494220160079253, guid: 1d9c47ad350428c49ab5adadcbde644e, type: 3}
       propertyPath: m_Name
       value: PauseMenu
@@ -4824,6 +4847,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 203.82141, y: 37.630447, z: 1}
   m_Center: {x: -8.573236, y: -6.277955, z: 0}
+--- !u!114 &1275693180 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7321684901304962753, guid: 49cae182280c33a4490e9614cfb4ce20, type: 3}
+  m_PrefabInstance: {fileID: 1109977080}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1279023439
 GameObject:
   m_ObjectHideFlags: 0
@@ -7384,6 +7418,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 203.82141, y: 37.630447, z: 1}
   m_Center: {x: -8.573236, y: -6.277955, z: 0}
+--- !u!1 &2120756455 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7589389490340329472, guid: 49cae182280c33a4490e9614cfb4ce20, type: 3}
+  m_PrefabInstance: {fileID: 1109977080}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2123845469 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5080349525400464227, guid: 8c77c77d1b192bb4c882b01fe2754917, type: 3}
