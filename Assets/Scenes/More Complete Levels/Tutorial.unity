@@ -3973,7 +3973,7 @@ GameObject:
   - component: {fileID: 988831977}
   m_Layer: 5
   m_Name: Canvas
-  m_TagString: Untagged
+  m_TagString: HUD
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7609,6 +7609,14 @@ PrefabInstance:
     - target: {fileID: 1411992199589467374, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
       propertyPath: m_Name
       value: Rusher Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721503482622784486, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4721503482622784486, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7818813755328319973, guid: 66b1d350071a35a4c83b5ae2b47ec432, type: 3}
       propertyPath: m_LocalPosition.x
