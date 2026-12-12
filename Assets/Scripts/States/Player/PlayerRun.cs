@@ -90,12 +90,12 @@ public class PlayerRun : PlayerState
             //Debug.Log("Switching to JUMP!!!!");
             stateMachine.ChangeState(new PlayerJump());
         }
-        else if (Input.GetKeyDown(KeyCode.Z))
+        else if (Input.GetKeyDown(KeyCode.Z)  || Input.GetKeyDown(KeyCode.Period))
         {
             StopFootsteps();
             stateMachine.ChangeState(new PlayerJab());
         }
-        else if (Input.GetKeyDown(KeyCode.X))
+        else if (Input.GetKeyDown(KeyCode.X)  || Input.GetKeyDown(KeyCode.Slash))
         {
             stateMachine.ChangeState(new PlayerParry());
         }
