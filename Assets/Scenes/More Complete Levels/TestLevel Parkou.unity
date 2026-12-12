@@ -1364,11 +1364,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 939462868750268080, guid: d1877edf460846342ac2879bfe9e054b, type: 3}
   m_PrefabInstance: {fileID: 260972048}
   m_PrefabAsset: {fileID: 0}
---- !u!225 &260972050 stripped
-CanvasGroup:
-  m_CorrespondingSourceObject: {fileID: 3068743859699909590, guid: d1877edf460846342ac2879bfe9e054b, type: 3}
-  m_PrefabInstance: {fileID: 260972048}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &260972051 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5741318492158200806, guid: d1877edf460846342ac2879bfe9e054b, type: 3}
@@ -4825,6 +4820,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 260972051}
     - target: {fileID: 2694441333679264280, guid: 9c7ad798e97dd2d4f93640d4628ef8d4, type: 3}
+      propertyPath: healthBar
+      value: 
+      objectReference: {fileID: 1908863000}
+    - target: {fileID: 2694441333679264280, guid: 9c7ad798e97dd2d4f93640d4628ef8d4, type: 3}
       propertyPath: healthText
       value: 
       objectReference: {fileID: 1908863002}
@@ -5915,11 +5914,6 @@ MonoBehaviour:
   combo: {fileID: 260972051}
   timer: {fileID: 1511847456}
   elapsedTime: 0
-  hpFill: {fileID: 1908863001}
-  hpGhostFill: {fileID: 1908863000}
-  hpGroup: {fileID: 1908862999}
-  comboGroup: {fileID: 260972049}
-  comboFade: {fileID: 260972050}
 --- !u!114 &1850015188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6227,6 +6221,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5284688421518832997, guid: dd55b306e8a5f5a48911e414e47fd0b6, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5284688421518832997, guid: dd55b306e8a5f5a48911e414e47fd0b6, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6239,26 +6241,15 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &1908863000 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8578692701670491274, guid: dd55b306e8a5f5a48911e414e47fd0b6, type: 3}
+  m_CorrespondingSourceObject: {fileID: 2071901845522895493, guid: dd55b306e8a5f5a48911e414e47fd0b6, type: 3}
   m_PrefabInstance: {fileID: 1908862998}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Script: {fileID: 11500000, guid: 593bff3ca123c1f43a753ae519892221, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
---- !u!114 &1908863001 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 841132157352855375, guid: dd55b306e8a5f5a48911e414e47fd0b6, type: 3}
-  m_PrefabInstance: {fileID: 1908862998}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_EditorClassIdentifier: '::'
 --- !u!114 &1908863002 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2666584742133270772, guid: dd55b306e8a5f5a48911e414e47fd0b6, type: 3}
@@ -6749,6 +6740,14 @@ PrefabInstance:
     - target: {fileID: 6577969463032301180, guid: 7b3860969766e1a41a57a6831a33480a, type: 3}
       propertyPath: m_Name
       value: CE Fixed
+      objectReference: {fileID: 0}
+    - target: {fileID: 9077832110806802349, guid: 7b3860969766e1a41a57a6831a33480a, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9077832110806802349, guid: 7b3860969766e1a41a57a6831a33480a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
