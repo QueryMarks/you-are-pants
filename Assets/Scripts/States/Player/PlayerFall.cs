@@ -39,12 +39,12 @@ public class PlayerFall : PlayerState
             //Debug.Log("Switching to JUMP!!!!");
             stateMachine.ChangeState(new PlayerJump());
         }
-        else if (Input.GetKeyDown(KeyCode.Z))
+        else if (Input.GetKeyDown(KeyCode.Z) || Input.GetKeyDown(KeyCode.Period))
         {
             player.gameObject.transform.localScale = new Vector3(player.facing, 1, 1);
             stateMachine.ChangeState(new PlayerAirCombo());
         }
-        else if (Input.GetKeyDown(KeyCode.X))
+        else if (Input.GetKeyDown(KeyCode.X) || Input.GetKeyDown(KeyCode.Slash))
         {
             player.gameObject.transform.localScale = new Vector3(player.facing, 1, 1);
             stateMachine.ChangeState(new PlayerParry());
