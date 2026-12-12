@@ -26,7 +26,7 @@ public class PlayerWashed : PlayerState
             Debug.Log("player transform x is " + player.gameObject.transform.position.x);
             Debug.Log("washer transform x is " + washer.transform.position.x);
         }
-        if (player.washedTimer <= 600)
+        if (player.washedTimer <= 300)
         {
             GameObject.Destroy(washer);
             stateMachine.ChangeState(new PlayerIdle());

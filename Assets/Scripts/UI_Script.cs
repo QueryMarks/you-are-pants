@@ -1,6 +1,6 @@
-using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class UI_Script : MonoBehaviour
 {
@@ -10,8 +10,6 @@ public class UI_Script : MonoBehaviour
     [SerializeField] TMP_Text combo;
     [SerializeField] TMP_Text timer;
     public float elapsedTime = 0f;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         
@@ -26,12 +24,12 @@ public class UI_Script : MonoBehaviour
 
     public void UpdateHP(int num)
     {
-        health.text = "HP: " + num;
+        health.text = num.ToString();
     }
 
     public void UpdateCombo(int num)
     {
-        combo.text = "Combo: " + num;
+        combo.text = num.ToString(); ;
     }
     public void UpdateTimer(float time)
     {
@@ -40,7 +38,7 @@ public class UI_Script : MonoBehaviour
         int milliseconds = Mathf.FloorToInt((time * 1000f) % 1000f);
 
         timer.text = string.Format(
-            "{0:00}:{1:00}:{2:000}",
+            "{0:00}:{1:00}<size=70%>.{2:000}</size>",
             minutes, seconds, milliseconds
         );
     }

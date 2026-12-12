@@ -19,7 +19,7 @@ public class PlayerAttack: PlayerState
 
     public override void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Z) && player.cancelCheck)
+        if ((Input.GetKeyDown(KeyCode.Z) || Input.GetKeyDown(KeyCode.Period)) && player.cancelCheck)
         {
             AttackCancel();
 

@@ -26,6 +26,7 @@ public class Health : MonoBehaviour
             return;
         }
         stunTimer = damager.hitstun;
+
         if (stateMachine != null)
         {
             //state machine will ask the state to handle taking damage
