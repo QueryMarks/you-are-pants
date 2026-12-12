@@ -130,7 +130,6 @@ public class Player : MonoBehaviour
         {
             sprite.color = Color.white;
             moveAccel = defaultMoveAccel;
-            movePower = defaultMovePower;
             collider.material = null;
             washedParticles.SetActive(false);
         }
@@ -269,24 +268,18 @@ public class Player : MonoBehaviour
 
     public void GoPuddled()
     {
-        puddleTimer = 300;
+        puddleTimer = 600;
         sprite.color = Color.sandyBrown;
-        moveAccel = 0.5f*defaultMoveAccel;
-        movePower = 0.5f*defaultMovePower;
-        washedParticles.SetActive(false);
-        SoundEffectManager.Play("Puddle");
+        moveAccel *= 0.5f;
+        movePower *= 0.5f;
     }
 
     public void GoWashed(GameObject washer)
     {
         PlayerWashed washedState = new PlayerWashed();
-        transform.localScale = new Vector3(1, 1, 1);
         washedState.washer = washer;
         stateMachine.ChangeState(washedState);
         collider.material = slippery;
         washedParticles.SetActive(true);
-        moveAccel = 0.3f*defaultMoveAccel;
-        movePower = 2f*defaultMovePower;
-        SoundEffectManager.Play("Washer");
     }
 }

@@ -1577,8 +1577,6 @@ MonoBehaviour:
   player: {fileID: 0}
   cameraZDistance: -10
   minChaseDistance: 0.05
-  backgroundImage: {fileID: 0}
-  isTest: 0
 --- !u!114 &271695489
 MonoBehaviour:
   m_ObjectHideFlags: 0
