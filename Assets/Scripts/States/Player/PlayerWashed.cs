@@ -8,7 +8,7 @@ public class PlayerWashed : PlayerState
         base.Enter();
         player.playerRigid.useGravity = false;
         player.washedTimer = 600 + 120;
-        player.moveAccel *= 0.3f;
+        //movement changes are set in the player script, not here, for parity with puddled
         player.animator.SetTrigger("Washed");
         player.sprite.color = Color.pink;
     }
