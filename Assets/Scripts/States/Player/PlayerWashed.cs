@@ -7,8 +7,8 @@ public class PlayerWashed : PlayerState
     {
         base.Enter();
         player.playerRigid.useGravity = false;
-        player.washedTimer = 600 + 120;
-        player.moveAccel *= 0.3f;
+        player.washedTimer = 300 + 120;
+        //movement changes are set in the player script, not here, for parity with puddled
         player.animator.SetTrigger("Washed");
         player.sprite.color = Color.pink;
     }
@@ -19,14 +19,14 @@ public class PlayerWashed : PlayerState
         {
             Vector3 washy = new Vector3(
                 washer.transform.position.x - 0.25f,
-                washer.transform.position.y,
+                washer.transform.position.y - 0.25f,
                 player.transform.position.z
                 );
             player.gameObject.transform.position = washy;
             Debug.Log("player transform x is " + player.gameObject.transform.position.x);
             Debug.Log("washer transform x is " + washer.transform.position.x);
         }
-        if (player.washedTimer <= 600)
+        if (player.washedTimer <= 300)
         {
             GameObject.Destroy(washer);
             stateMachine.ChangeState(new PlayerIdle());
