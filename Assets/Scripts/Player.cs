@@ -125,6 +125,7 @@ public class Player : MonoBehaviour
         {
             sprite.color = Color.white;
             moveAccel = defaultMoveAccel;
+            movePower = defaultMovePower;
             collider.material = null;
             washedParticles.SetActive(false);
         }
