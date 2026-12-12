@@ -1,0 +1,44 @@
+Gameplay:
+Adjusted the shopping carts:
+	Cart given arrows to indicate which way it will move	
+	Cart physics has been adjusted:
+	Cart will now stop when the player jumps off.
+	Cart has a higher acceleration causing them to move faster.
+	Cart has been given a center divider to help the player move in the direction they want to move in.
+
+Pickups are now only picked up after living for 30 frames
+Washed status now greatly speeds up the player, making it faster to navigate but harder to control
+
+Levels:
+Level 2:
+	Added several platforms to help guide the player around the level.
+	Added new enemy locations.
+	Added new signs.
+
+Level 1:
+	Removed placeholder assets.
+	Adjusted location of some traps and signs.
+
+Tutorial Level:
+	Added Tutorial Level
+	Added new Shirt Enemy
+
+Keybinds:
+	Alternative attack keys added:
+	"." is attack
+	"/" is parry
+
+Visuals:
+	Rusher enemy given a new sprite
+
+	Main menu was revamped: given new art and animations
+	Improved UI design of pause menu
+	
+	T-Shirt Cannon enemy was given animations
+	Revamped enemy health bar
+	Fixed washing machine visuals
+
+	Reworked parry animation and sound to be more impactful and intuitive. Lengthened parry as well.
+	Attack hitbox effects
+
+	New thumbnail for itch.io
