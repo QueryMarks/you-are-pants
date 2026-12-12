@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1fee907c201991749b3822dbdc23eaa0
+guid: 3aa3d155d03622a4a9449c70be7d2130
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2005972906922651069
-    second: ui_bar_track_0
+      213: 6881151382777837136
+    second: Bar-1.png_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +52,7 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
-  spriteBorder: {x: 18, y: 18, z: 18, w: 18}
+  spriteBorder: {x: 3, y: 11, z: 3, w: 8}
   spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ui_bar_track_0
+      name: Bar-1.png_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 60
-        height: 48
+        width: 22
+        height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dbdae221bb5a6db10800000000000000
-      internalID: 2005972906922651069
+      spriteID: 056392889b2ce7f50800000000000000
+      internalID: 6881151382777837136
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ui_bar_track_0: 2005972906922651069
+      Bar-1.png_0: 6881151382777837136
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

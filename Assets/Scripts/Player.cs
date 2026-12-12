@@ -29,6 +29,8 @@ public class Player : MonoBehaviour
     public int highestCombo = 0;
 
     public bool canDoubleJump = true;
+    private float maxHealth;
+    [SerializeField] FloatingHealthBar healthBar;
     [SerializeField] TextMeshProUGUI comboText = null;
     [SerializeField] TextMeshProUGUI healthText = null;
 
@@ -75,8 +77,9 @@ public class Player : MonoBehaviour
 
         defaultMovePower = movePower;
         defaultMoveAccel = moveAccel;
-        
 
+        maxHealth = health.health;
+        healthBar = GameObject.FindWithTag("HUD").GetComponentInChildren<FloatingHealthBar>();
         UpdateUI();
     }
 
@@ -88,6 +91,8 @@ public class Player : MonoBehaviour
 
             //Debug.Log("IT JUMPS IN THE NORMAL PLAYER WORLD");
         }
+        if (healthBar != null) healthBar.UpdateHealthBar(health.health, maxHealth);
+
     }
 
     private void FixedUpdate()
