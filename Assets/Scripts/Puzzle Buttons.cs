@@ -70,11 +70,11 @@ public class PuzzleButtons : MonoBehaviour
 
         if(respawnSpot.z != -1)
         {
-            if(transform.position.x >= rightSpot.x && transform.position.x <= rightSpot.x + 1)
+            if(Mathf.Abs(transform.position.x - rightSpot.x) <= 1f)
             {
                 //Debug.Log("Corret X");
                 //I am within the right spot on the X!
-                if(transform.position.y >= rightSpot.y && transform.position.y <= rightSpot.y + 1)
+                if(Mathf.Abs(transform.position.y - rightSpot.y) <= 1f)
                 {
                     //Debug.Log("Correct Y");
                     //I am within the right spot on both X and Y!
