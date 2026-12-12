@@ -14,7 +14,6 @@ public class RushAttack : RusherState
         rush.hitbox.SetActive(true);
         rush.animator.SetTrigger("Attack");
         enemy.enemyRigid.linearVelocity = Vector3.Normalize(enemy.player.transform.position - enemy.transform.position) * rush.attackSpeed;
-        once = true;
     }
     public override void FixedUpdate()
     {

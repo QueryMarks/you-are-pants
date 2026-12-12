@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 5890363502785370484}
   m_Layer: 0
   m_Name: Ball
-  m_TagString: EnemyProj
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -167,7 +167,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Damager
   owner: {fileID: 7592088590908664865, guid: c6b526592a2b4434386eb47fcf1bb6fb, type: 3}
-  damageAlign: 1
+  damageAlign: 0
   damage: 10
   hitstun: 3
-  knockback: {x: 2, y: 0, z: 0}
+  knockback: {x: 0, y: 0, z: 0}
