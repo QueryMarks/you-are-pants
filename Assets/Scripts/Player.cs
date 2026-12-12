@@ -264,7 +264,7 @@ public class Player : MonoBehaviour
 
     public void GoPuddled()
     {
-        puddleTimer = 600;
+        puddleTimer = 300;
         sprite.color = Color.sandyBrown;
         moveAccel = 0.5f*defaultMoveAccel;
         movePower = 0.5f*defaultMovePower;
